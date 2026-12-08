@@ -31,6 +31,7 @@ MCP is rapidly becoming the standard for connecting AI agents to external tools.
 
 ## Platforms and Services
 
+- [A2A Paid Gateway](https://a2a.intelliliving.kr) — Hosted MCP and A2A gateway that sells metered skill calls against prepaid credits and answers `402` with top-up options when credit runs out.
 - [xpay](https://xpay.sh) - No-code MCP monetization platform. Register your server, set per-tool prices, and get a proxy URL in under 2 minutes. Supports fiat and crypto payments.
 - [Nevermined](https://nevermined.io/) - AI-native billing infrastructure supporting usage-based, outcome-based, and value-based pricing models for AI services.
 - [Moesif](https://www.moesif.com/) - API analytics and monetization platform with usage-based billing capabilities adaptable to MCP server metering.
