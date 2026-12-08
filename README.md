@@ -34,6 +34,7 @@ MCP is rapidly becoming the standard for connecting AI agents to external tools.
 - [xpay](https://xpay.sh) - No-code MCP monetization platform. Register your server, set per-tool prices, and get a proxy URL in under 2 minutes. Supports fiat and crypto payments.
 - [Nevermined](https://nevermined.io/) - AI-native billing infrastructure supporting usage-based, outcome-based, and value-based pricing models for AI services.
 - [Moesif](https://www.moesif.com/) - API analytics and monetization platform with usage-based billing capabilities adaptable to MCP server metering.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Prepaid spend-only MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 signed) and OpenAPI 3.0.3 giving agents bounded budgets for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero withdrawal endpoints.
 
 ## Server Registries
 
