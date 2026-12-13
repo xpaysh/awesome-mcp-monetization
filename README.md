@@ -34,6 +34,7 @@ MCP is rapidly becoming the standard for connecting AI agents to external tools.
 - [xpay](https://xpay.sh) - No-code MCP monetization platform. Register your server, set per-tool prices, and get a proxy URL in under 2 minutes. Supports fiat and crypto payments.
 - [Nevermined](https://nevermined.io/) - AI-native billing infrastructure supporting usage-based, outcome-based, and value-based pricing models for AI services.
 - [Moesif](https://www.moesif.com/) - API analytics and monetization platform with usage-based billing capabilities adaptable to MCP server metering.
+- [x402Pilot](https://apix402data.com) - Multi-chain x402 clearinghouse, pre-payment endpoint verifier, and monetized MCP server (`apix402data-mcp`) supporting Base, Solana, and EVM stablecoin payments.
 
 ## Server Registries
 
