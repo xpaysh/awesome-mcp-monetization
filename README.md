@@ -64,6 +64,7 @@ Common approaches to pricing MCP server tools:
 
 ## Tutorials and Guides
 
+- [Awesome MCP Business](https://github.com/theagentexperiencecompany/awesome-mcp-business#monetize) — Seven MCP pricing models with links to the products’ pricing pages and documentation.
 - [Coinbase x402 MCP Server Tutorial](https://docs.cdp.coinbase.com/x402/docs/x402-mcp-server) - Official guide to building an MCP server with x402 payment gating.
 - [Vercel x402-mcp Integration](https://vercel.com/blog/x402-mcp) - Blog post on adding payment gates to MCP servers with 3 lines of code.
 - [PaidMCP Lightning Tutorial](https://github.com/paidmcp/paidmcp#getting-started) - Getting started with Bitcoin Lightning payments for MCP servers.
